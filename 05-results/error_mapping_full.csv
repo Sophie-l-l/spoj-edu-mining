@@ -1,0 +1,21 @@
+#,Surface Error Category,Specific Subtype / Example,Typical Compiler or Runtime Cue,Likely Cognitive Cause,Bloom Level,Reasoning Pattern for LLM
+1,Lexical,"Invalid character, unterminated string/comment","invalid character, unterminated string literal",MENTAL_TYPO,Below Remember,Simple slip in typing or punctuation – no conceptual deficit.
+2,Syntax,"Missing semicolon/bracket, unexpected token","expected ‘;’ before…, unclosed ‘)’",MENTAL_TYPO,Below Remember,Compiler reports punctuation/structure error → carelessness.
+3,Syntax,Wrong keyword order / forgotten keyword,"syntax error, unexpected identifier",KNOWLEDGE_GAP,Remember,Forgot language syntax rule or keyword form.
+4,Semantic / Type,Undefined variable/class / unknown symbol,"undefined reference, name not defined",KNOWLEDGE_GAP,Remember,Didn’t memorize declaration or definition.
+5,Semantic / Type,Type mismatch or invalid cast,"cannot convert from …, TypeError",MISCONCEPTION,Understand,Misunderstood type system or implicit conversion.
+6,Semantic / Type,Wrong operator / comparison use,"invalid operand, boolean cannot be dereferenced",MISCONCEPTION,Understand,Misapplied operator semantics (equality vs identity).
+7,Link / Binding,"Unresolved symbol, duplicate definition","undefined reference to …, multiple definition of …",STRUCTURAL_BLINDNESS,Analyse,Doesn’t grasp module/scope relationships or linking process.
+8,Build / Config,Package/library missing,"module not found, package does not exist",STRUCTURAL_BLINDNESS,Analyse,Misunderstood environment or project structure.
+9,Runtime / Exception,Divide by zero,"ZeroDivisionError, ArithmeticException",MISCONCEPTION,Apply,Failed to consider mathematical rules or input validation.
+10,Runtime / Exception,Null/None dereference,"NullPointerException, TypeError: 'NoneType' object…",STRUCTURAL_BLINDNESS,Analyse,Misunderstood object references / initialization flow.
+11,Runtime / Exception,Array index out of bounds,IndexError: list index out of range,WRONG_CHOICE / MISCONCEPTION,Analyse / Understand,Wrong loop boundary or logic misanalysis.
+12,Concurrency / Timing,"Deadlock, timeout, race condition","deadlock detected, operation timed out",STRUCTURAL_BLINDNESS,Analyse,Failed to grasp parallel execution dependencies.
+13,Functional / Logic,Off-by-one error,No compiler error; wrong output / assert fail,WRONG_CHOICE,Analyse,Incorrect boundary planning in algorithm.
+14,Functional / Logic,Wrong condition / branch,"Fails tests, incorrect result",MISCONCEPTION,Understand,Misunderstood conditional or boolean logic.
+15,Functional / Logic,Wrong algorithm strategy,time limit exceeded / wrong output,WRONG_CHOICE,Analyse,Selected inappropriate solution method.
+16,Quality / Non-Functional,"Hard-coded constant, duplicate code",No error; style warning,QUALITY_GAP,Evaluate,Knows better practice but ignores quality standard.
+17,Quality / Non-Functional,Inefficient loop / redundant computation,performance warning,QUALITY_GAP,Evaluate,Aware of better approach but chose lazy implementation.
+18,Environment / Deployment,Path / version mismatch,"file not found, unsupported class version",STRUCTURAL_BLINDNESS,Analyse,Fails to see runtime environment differences.
+19,Security / Weakness,Unsafe input handling / injection,Static analysis warning (CWE-89 etc.),QUALITY_GAP,Evaluate,Neglects security quality standards taught.
+20,Functional / Logic,Copied or empty solution,None / submission placeholder,LACK_OF_INNOVATION,Create,No creative attempt or problem-solving effort.

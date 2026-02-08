@@ -1,0 +1,20 @@
+# Data files with PII
+*.xlsx
+*user_profiles*
+*submission_spoj*
+cleaned_data*
+cleaned_threads_with_intervals.csv
+threads_with_intervals*.csv
+*time_to_solve_per_user*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google Colab
+.colab/
